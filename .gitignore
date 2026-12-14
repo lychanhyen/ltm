@@ -1,0 +1,42 @@
+# Build output
+bin/
+*.class
+sources.txt
+
+# IDE / workspace metadata
+.idea/
+*.iml
+.vscode/
+.metadata/
+*.launch
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Local secrets / credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+credentials*
+secrets*
+token.txt
+
+# Local database backups (do not ignore the sample schema/migration in sql/)
+*.dump
+*.sql.gz
+*backup*.sql
+p0-backup/
+
+# Keep the sample schema and P0 migration
+!sql/quiz_game.sql
+!sql/migrate-p0.sql
